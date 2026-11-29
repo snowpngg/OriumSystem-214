@@ -1,0 +1,18 @@
+# ❄ NPCs — valores iniciais ao cadastrar um novo NPC (depois tudo é editado pelo menu /orium → NPCs)
+# true = liberado | false = bloqueado
+defaults:
+  frozen: false       # congelado
+  pvp: false          # PvP
+  voice: true         # voice chat
+  invulnerable: true  # imune a dano
+  invisible: false    # invisível
+  clickable: false    # outros jogadores podem interagir com ele
+  break: false        # quebrar blocos
+  place: false        # colocar blocos
+  interact: true      # abrir baús/portas/botões
+  drop: false         # dropar itens
+  pickup: false       # pegar itens
+  chat: true          # falar no chat
+  commands: true      # usar comandos
+  hunger: false       # perder fome
+  mob_target: false   # ser alvo de mobs

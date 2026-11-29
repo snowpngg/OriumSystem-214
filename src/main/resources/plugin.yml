@@ -1,0 +1,29 @@
+name: OriumSystem
+version: '${project.version}'
+main: dev.orium.OriumSystem
+api-version: '1.21'
+description: Painel administrativo por menus — NPCs, KillKick, regras do mundo, chat, manutenção e anúncios.
+authors: [Orium]
+softdepend: [PlaceholderAPI, voicechat]
+commands:
+  orium:
+    description: Abre o painel do OriumSystem
+    usage: /orium
+    aliases: [os, orium-menu]
+    permission: orium.admin
+permissions:
+  orium.admin:
+    description: Acesso ao painel e aos comandos administrativos
+    default: op
+  orium.bypass:
+    description: Ignora as regras globais do mundo (quebrar, colocar, PvP, congelar todos...)
+    default: op
+  orium.chat.bypass:
+    description: Fala mesmo com o chat travado / modo lento
+    default: op
+  orium.maintenance.bypass:
+    description: Entra durante a manutenção
+    default: op
+  orium.killkick.bypass:
+    description: Não é eliminado pelo KillKick
+    default: false

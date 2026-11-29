@@ -1,0 +1,27 @@
+# ❄ OriumSystem — configuração geral
+# Quase tudo é alterado direto pelo menu (/orium). O que mudar pelo menu fica salvo em data.yml
+# e tem prioridade sobre os valores abaixo.
+debug: false
+
+# Mensagens de entrada/saída (<player>). Liga/desliga pelo menu.
+messages:
+  join: "<dark_gray>[<green>+<dark_gray>] <#67E8F9><player> <gray>entrou no servidor."
+  quit: "<dark_gray>[<red>-<dark_gray>] <#67E8F9><player> <gray>saiu do servidor."
+
+# Tela mostrada a quem tenta entrar durante a manutenção
+maintenance:
+  kick-message:
+    - "<gradient:#67E8F9:#38BDF8:#818CF8><bold>ORIUM</bold></gradient>"
+    - ""
+    - "<#67E8F9><bold>Servidor em manutenção</bold>"
+    - ""
+    - "<gray>Voltamos em breve. Obrigado pela paciência!"
+
+# Anúncios automáticos (ligar/desligar e intervalo pelo menu)
+announcer:
+  enabled: false
+  interval-seconds: 120
+  format: "<prefix>"
+  messages:
+    - "<#67E8F9>Bem-vindo! Respeite as regras e divirta-se."
+    - "<#67E8F9>Encontrou um problema? Fale com a equipe."

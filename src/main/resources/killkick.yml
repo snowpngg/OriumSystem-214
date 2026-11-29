@@ -1,0 +1,22 @@
+# ☠ KillKick
+enabled: true
+kick-delay-seconds: 3      # tempo entre a morte e o kick
+ignore-npcs: true
+ignored-worlds: []
+bypass-permission: orium.killkick.bypass
+log-eliminations: true
+max-log-entries: 200
+broadcast: false
+
+reasons:
+  player: "PvP (<killer>)"
+  environment: "Ambiente (<cause>)"
+
+kick-message:
+  - "<gradient:#67E8F9:#38BDF8:#818CF8><bold>ORIUM</bold></gradient>"
+  - ""
+  - "<#67E8F9><bold>Você foi eliminado!</bold>"
+  - ""
+  - "<gray>Sua participação nesta partida chegou ao fim."
+  - ""
+  - "<dark_gray>Motivo: <#38BDF8><reason>"

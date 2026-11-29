@@ -1,0 +1,38 @@
+# ❄ OriumSystem — mensagens (MiniMessage). <prefix> = prefixo abaixo
+prefix: "<gradient:#67E8F9:#38BDF8:#818CF8><bold>ORIUM</bold></gradient> <dark_gray>»</dark_gray> "
+
+no-permission: "<prefix><#F87171>✖ Você não tem permissão para isso."
+unknown-subcommand: "<prefix><#F87171>✖ Subcomando desconhecido. <gray>Use <#67E8F9>/orium help</#67E8F9>."
+player-not-found: "<prefix><#F87171>✖ Jogador <white><player></white> não encontrado. <gray>(ele precisa ter entrado no servidor antes)"
+reload-done: "<prefix><#67E8F9>✔ Configurações recarregadas."
+voice-no-integration: "<prefix><#FBBF24>⚠ Simple Voice Chat não está ativo: a configuração foi salva, mas <white>não tem efeito</white> até ele existir."
+
+help:
+  - ""
+  - "  <gradient:#67E8F9:#38BDF8:#818CF8><bold>❄ ORIUM SYSTEM</bold></gradient> <dark_gray>—</dark_gray> <gray>tudo pelo menu: <#67E8F9>/orium"
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium</#67E8F9> <gray>abre o painel (menus)"
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium npc add|remove|list <jogador></#67E8F9>"
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium npc set <jogador> <permissão> on|off</#67E8F9> <gray>break, place, pvp, chat..."
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium killkick on|off|status|log</#67E8F9>"
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium maintenance on|off</#67E8F9> <gray>modo manutenção"
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium chat lock|unlock|clear</#67E8F9>"
+  - "  <dark_gray>▪</dark_gray> <#67E8F9>/orium reload</#67E8F9>"
+  - ""
+
+chat:
+  locked: "<prefix><#F87171>✖ O chat está travado no momento."
+  slow: "<prefix><#F87171>✖ Modo lento: aguarde <white><time>s</white> para falar novamente."
+
+killkick:
+  broadcast: "<prefix><#67E8F9>☠ <white><player></white> <gray>foi eliminado. <dark_gray>(<opponent>)"
+
+placeholders:
+  yes: "Sim"
+  no: "Não"
+  on: "Ativado"
+  off: "Desativado"
+  na: "N/A"
+  npc: "NPC"
+  player: "Jogador"
+  active: "Ativo"
+  inactive: "Inativo"
